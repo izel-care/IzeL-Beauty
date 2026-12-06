@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8edf0">
+<title>IZEL — Beauty, Made Yours</title>
+<style>
+:root{--ink:#30252a;--muted:#786970;--rose:#b96f83;--pale:#f8edf0;--cream:#fffaf7;--line:#eadde1}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.top{background:#3c2b32;color:#fff;text-align:center;padding:9px 14px;font-size:12px;letter-spacing:1.2px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 6%;border-bottom:1px solid var(--line);background:#fffaf7;position:sticky;top:0;z-index:5}
+.logo{font-family:Georgia,serif;font-size:30px;letter-spacing:5px}.logo small{display:block;font:9px Arial;letter-spacing:3px;text-align:center;color:var(--muted);margin-top:3px}
+nav{display:flex;gap:25px;font-size:13px;color:#59484f}nav a:hover{color:var(--rose)}
+.actions{display:flex;gap:12px}.pill{border:1px solid var(--line);border-radius:30px;padding:10px 15px;background:white;font-size:12px}
+.hero{padding:65px 7%;display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center;background:linear-gradient(110deg,#f8edf0,#fdf6f2)}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--rose);font-weight:bold}.hero h1{font:normal clamp(42px,6vw,72px)/1.04 Georgia,serif;margin:17px 0}.hero p{color:var(--muted);line-height:1.8;max-width:430px;font-size:15px}
+.cta{display:inline-block;background:#3c2b32;color:white;padding:14px 23px;border-radius:3px;margin-top:13px;font-size:12px;letter-spacing:1px}.hero-art{min-height:360px;border-radius:48% 48% 8px 8px;background:radial-gradient(circle at 50% 38%,#fff 0 14%,transparent 15%),linear-gradient(145deg,#e8c6ce,#c98c9d 55%,#8e596b);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-art:before{content:"";position:absolute;width:190px;height:260px;border:1px solid #fff9;border-radius:90px 90px 25px 25px;transform:rotate(-12deg);background:linear-gradient(90deg,#ffffff55,#ffffff08)}
+.hero-art:after{content:"IZEL";font:42px Georgia;color:#fff;letter-spacing:9px;text-shadow:0 2px 12px #754b5b;z-index:1}
+section{padding:55px 6%}.section-head{text-align:center;margin-bottom:28px}.section-head span{font-size:10px;letter-spacing:3px;color:var(--rose)}.section-head h2{font:normal 36px Georgia;margin:10px 0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.cat{background:var(--pale);padding:26px 15px;text-align:center;border-radius:5px}.cat b{display:block;font:20px Georgia;margin-bottom:7px}.cat span{font-size:11px;color:var(--muted)}
+.toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:25px 0}.toolbar input{padding:12px 14px;border:1px solid var(--line);border-radius:3px;width:min(100%,270px);background:white}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:white;padding:9px 13px;border-radius:30px;font-size:11px}.filter.active{background:#3c2b32;color:white}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product{background:white;border:1px solid var(--line);padding:10px;border-radius:5px}.photo{height:190px;border-radius:3px;display:flex;align-items:center;justify-content:center;font:46px Georgia;color:#fff;background:linear-gradient(145deg,#e9cbd2,#b77d8e)}.product:nth-child(4n+2) .photo{background:linear-gradient(145deg,#e7d8c9,#ad8c76)}.product:nth-child(4n+3) .photo{background:linear-gradient(145deg,#d9d6ca,#89917d)}.product:nth-child(4n+4) .photo{background:linear-gradient(145deg,#d8c8e2,#967fa7)}
+.product h3{font:18px Georgia;margin:13px 2px 5px}.desc{font-size:11px;color:var(--muted);margin:0 2px 10px}.price{font-weight:bold;font-size:14px;margin:0 2px}.note{font-size:10px;color:#9a7c86;margin:7px 2px}.order{width:100%;margin-top:9px;border:0;background:#3c2b32;color:#fff;padding:11px;border-radius:3px;font-size:11px;letter-spacing:.7px}
+.banner{background:#f4e5e9;text-align:center;padding:42px 15px}.banner h2{font:32px Georgia;margin:0 0 10px}.banner p{color:var(--muted);font-size:13px}
+footer{background:#30252a;color:#f9eef1;padding:38px 7%;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}footer .logo{font-size:25px}footer p{font-size:12px;color:#d7c5cb;line-height:1.7}.fine{font-size:10px;color:#c9b5bd}
+@media(max-width:760px){header{padding:14px 4%}nav{display:none}.hero{grid-template-columns:1fr;padding:45px 7%}.hero-art{min-height:250px}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr);gap:10px}.photo{height:150px}.toolbar{align-items:flex-start;flex-direction:column}.section-head h2{font-size:30px}section{padding:42px 4%}}
+</style>
+</head>
+<body>
+<div class="top">BEAUTY FINDS • CURATED WITH CARE • BHATKAL, INDIA</div>
+<header>
+  <a class="logo" href="#">IZEL<small>BEAUTY & CARE</small></a>
+  <nav><a href="#shop">SHOP</a><a href="#categories">CATEGORIES</a><a href="#about">ABOUT IZEL</a></nav>
+  <div class="actions"><a class="pill" href="#shop">Explore</a><a class="pill" href="#contact">Contact</a></div>
+</header>
+<main>
+  <div class="hero">
+    <div><div class="eyebrow">A LITTLE LOVE FOR YOUR EVERYDAY</div><h1>Feel good.<br>Look lovely.</h1><p>Discover beauty and self-care essentials picked to make your everyday routine feel special. Your beauty shelf, refreshed.</p><a class="cta" href="#shop">SHOP THE COLLECTION</a></div>
+    <div class="hero-art" aria-label="Izel brand artwork"></div>
+  </div>
+  <section id="categories">
+    <div class="section-head"><span>FIND YOUR FAVOURITES</span><h2>Shop by category</h2></div>
+    <div class="categories">
+      <a class="cat" href="#shop" onclick="setFilter('Makeup')"><b>Makeup</b><span>Everyday essentials</span></a>
+      <a class="cat" href="#shop" onclick="setFilter('Skincare')"><b>Skincare</b><span>Care for your skin</span></a>
+      <a class="cat" href="#shop" onclick="setFilter('Accessories')"><b>Accessories</b><span>Little beauty extras</span></a>
+      <a class="cat" href="#shop" onclick="setFilter('Combos')"><b>Beauty combos</b><span>Lovely gift sets</span></a>
+    </div>
+  </section>
+  <section id="shop">
+    <div class="section-head"><span>THE IZEL EDIT</span><h2>Beauty picks</h2></div>
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter active" onclick="setFilter('All')">All</button>
+        <button class="filter" onclick="setFilter('Makeup')">Makeup</button>
+        <button class="filter" onclick="setFilter('Skincare')">Skincare</button>
+        <button class="filter" onclick="setFilter('Accessories')">Accessories</button>
+        <button class="filter" onclick="setFilter('Combos')">Combos</button>
+      </div>
+      <input id="search" type="search" placeholder="Search products..." oninput="render()">
+    </div>
+    <div class="products" id="products"></div>
+    <p class="fine">Product names and prices shown are sample placeholders. Replace them with verified stock, exact brand details, MRP and selling prices before publishing.</p>
+  </section>
+  <div class="banner"><h2>Your beauty, your way.</h2><p>Thoughtful finds for everyday routines and thoughtful gifting.</p><a class="cta" href="#contact">ASK ABOUT A PRODUCT</a></div>
+  <section id="about"><div class="section-head"><span>HELLO FROM IZEL</span><h2>Beauty made simple</h2></div><p style="max-width:650px;margin:auto;text-align:center;color:#786970;line-height:1.9;font-size:14px">IZEL is a beauty and self-care store concept bringing together makeup, skincare and little everyday essentials. We believe shopping for beauty should feel easy, welcoming and joyful.</p></section>
+</main>
+<footer id="contact">
+  <div><div class="logo">IZEL</div><p>BEAUTY & CARE<br>Bhatkal, Karnataka, India</p></div>
+  <div><b>Need help choosing?</b><p>Message us on WhatsApp for product availability,<br>prices and local orders.</p><a class="cta" id="whatsapp" href="#" target="_blank">CHAT ON WHATSAPP</a></div>
+  <div><p>Instagram: @izelbeauty<br><span class="fine">Replace with your real Instagram handle and contact details.</span></p></div>
+</footer>
+<script>
+const items=[
+ {name:"Everyday Lip Colour",cat:"Makeup",desc:"A sample listing — add shade and brand",price:"₹—",icon:"L"},
+ {name:"Kajal Essential",cat:"Makeup",desc:"A sample listing — add exact product details",price:"₹—",icon:"K"},
+ {name:"Daily Face Cleanser",cat:"Skincare",desc:"A sample listing — add skin type and size",price:"₹—",icon:"C"},
+ {name:"Hydration Moisturizer",cat:"Skincare",desc:"A sample listing — add brand and quantity",price:"₹—",icon:"H"},
+ {name:"Makeup Brush Set",cat:"Accessories",desc:"A sample listing — add brush count",price:"₹—",icon:"B"},
+ {name:"Hair Clip Set",cat:"Accessories",desc:"A sample listing — add colours and quantity",price:"₹—",icon:"I"},
+ {name:"Beauty Starter Combo",cat:"Combos",desc:"A sample bundle — list included products",price:"₹—",icon:"✦"},
+ {name:"Self-Care Gift Set",cat:"Combos",desc:"A sample bundle — list included products",price:"₹—",icon:"G"}
+];
+let active="All";
+function setFilter(c){active=c;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.textContent===c));render()}
+function render(){const q=document.getElementById("search").value.toLowerCase();const list=items.filter(x=>(active==="All"||x.cat===active)&&(x.name+" "+x.cat).toLowerCase().includes(q));document.getElementById("products").innerHTML=list.map(x=>`<article class="product"><div class="photo">${x.icon}</div><h3>${x.name}</h3><p class="desc">${x.desc}</p><p class="price">${x.price}</p><p class="note">${x.cat}</p><button class="order" onclick="order('${x.name}')">ENQUIRE TO ORDER</button></article>`).join("")||"<p>No products found.</p>"}
+function order(name){const phone="91XXXXXXXXXX";const msg=encodeURIComponent("Hi IZEL, I'm interested in "+name+". Please share availability and price.");window.open("https://wa.me/"+phone+"?text="+msg,"_blank")}
+render();
+</script>
+</body></html>
